@@ -40,3 +40,13 @@ Version 4 additions (T3B+Mstlk3)
 - Dances 1 to 6: motion capture from the CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu). The database was created with funding from NSF EIA-0196217. Changed: converted to this skeleton and cut into loops.
 - Dances 7 and 8 and the crouch: Microsoft Rocketbox, MIT License (text above). Changed: converted and cut into loops.
 - Twelve separate character files made from the same six people, with coloured thobes.
+
+
+100STYLE dataset (side and backward steps, v6)
+Ian Mason, Sebastian Starke, Taku Komura - https://doi.org/10.5281/zenodo.8127870
+Licence: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). The recordings were cut, retargeted and looped.
+
+
+Voices (t4_voices_v8.zip)
+Spoken with Piper, voice ar_JO-clartts, trained on ClArTTS - https://www.clartts.com/
+Licence: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Pitch and loudness were changed.
