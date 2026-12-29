@@ -34,3 +34,9 @@ Version 3 additions (T3B+Mstlk3)
 - Dances (m_dancing_neutral, cool, aggressive, silly): Microsoft Rocketbox, Copyright (c) Microsoft Corporation, MIT License. Changed: converted and cut into loops.
 - Weapon models (t4_guns.kn5) and weapon sounds: made for this package.
 - Thobe: changed from the earlier model (collar, placket, buttons, cloth).
+
+
+Version 4 additions (T3B+Mstlk3)
+- Dances 1 to 6: motion capture from the CMU Graphics Lab Motion Capture Database (mocap.cs.cmu.edu). The database was created with funding from NSF EIA-0196217. Changed: converted to this skeleton and cut into loops.
+- Dances 7 and 8 and the crouch: Microsoft Rocketbox, MIT License (text above). Changed: converted and cut into loops.
+- Twelve separate character files made from the same six people, with coloured thobes.
